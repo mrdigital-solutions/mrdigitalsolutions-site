@@ -63,6 +63,7 @@ export function demarrer() {
     gsap.ticker.add(tic);
     gsap.ticker.lagSmoothing(0);
     html.classList.add('lenis');
+    window.__lenis = lenis;
 
     /* Préchargement + entrée du hero */
     const titre = SplitText.create('.hero-titre', { type: 'words', mask: 'words', aria: 'auto' });
@@ -190,7 +191,7 @@ export function demarrer() {
       document.removeEventListener('pointerover', survol);
       document.removeEventListener('pointerleave', sortie); document.removeEventListener('pointerenter', entree);
       aimants.forEach((f) => f()); tuiles.forEach((f) => f());
-      gsap.ticker.remove(tic); lenis.destroy(); lenis = null; html.classList.remove('lenis');
+      gsap.ticker.remove(tic); lenis.destroy(); lenis = null; window.__lenis = null; html.classList.remove('lenis');
       titre.revert();
     };
   });

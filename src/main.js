@@ -121,3 +121,23 @@ if (!calme.matches) {
     addEventListener('load', () => auRepos(lancer, { timeout: 2500 }), { once: true });
   }
 }
+
+/* Mentions légales : repliées, ouvertes au clic (ou via le lien #mentions) */
+const btnMentions = document.querySelector('.pied-mentions');
+const mentions = document.getElementById('mentions');
+if (btnMentions && mentions) {
+  const ouvrir = (oui, defiler) => {
+    mentions.hidden = !oui;
+    btnMentions.setAttribute('aria-expanded', String(oui));
+    if (!oui || !defiler) return;
+    requestAnimationFrame(() => {
+      const l = window.__lenis;
+      if (l) { l.resize(); l.scrollTo(document.documentElement.scrollHeight); return; }
+      mentions.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'end' });
+    });
+  };
+  btnMentions.addEventListener('click', () => ouvrir(mentions.hidden, true));
+  const parAncre = () => { if (location.hash === '#mentions') ouvrir(true, true); };
+  addEventListener('hashchange', parAncre);
+  parAncre();
+}

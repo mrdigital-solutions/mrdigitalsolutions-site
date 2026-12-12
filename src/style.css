@@ -322,16 +322,20 @@
   @keyframes pulse { 0% { transform: scale(1); opacity: .5; } 100% { transform: scale(1.7); opacity: 0; } }
 
   /* ───── Pied de page ───── */
-  .pied { background: #fff; border-top: 1px solid var(--color-ligne); padding-top: 24px; overflow: hidden; }
-  .pied-haut { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 26px; }
-  .pied-haut img { display: block; height: 30px; width: auto; }
+  .pied { background: #fff; border-top: 1px solid var(--color-ligne); padding: 24px 0 28px; overflow: hidden; }
+  .pied-barre { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px 32px; }
+  .pied-barre img { display: block; height: 30px; width: auto; }
   .pied-liens { display: flex; flex-wrap: wrap; gap: 10px 26px; font-weight: 500; }
-  .legal { font-size: .82rem; color: var(--color-gris); line-height: 1.6; }
+  .pied-mentions { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+  .copy { font-size: .85rem; color: var(--color-gris); margin: 0; }
+  .legal { margin-top: 22px; padding: 20px 22px; border-radius: 18px; background: var(--color-papier); border: 1px solid var(--color-ligne); font-size: .85rem; color: var(--color-gris); line-height: 1.65; }
+  .legal:not([hidden]) { animation: legal-ouvre .4s var(--ease-sortie); }
+  @keyframes legal-ouvre { from { opacity: 0; transform: translateY(-6px); } }
+  .legal-titre { margin: 0 0 6px; font-family: var(--font-sans); font-size: .9rem; font-weight: 700; color: var(--color-encre); letter-spacing: 0; }
   .legal p { margin: 0; }
   .legal a { color: inherit; }
-  .copy { font-size: .8rem; color: var(--color-gris); margin: 16px 0 0; }
-  .mot-geant { overflow: hidden; line-height: .9; padding-top: .04em; margin: 0 0 44px; border-bottom: 1px solid var(--color-ligne); }
-  .mot-geant span { display: block; font-family: var(--font-display); font-weight: 800; font-size: 17.5vw; letter-spacing: -.06em; white-space: nowrap; text-align: center; color: var(--color-encre); font-variation-settings: "wdth" 80; background: linear-gradient(180deg, var(--color-encre) 30%, var(--color-bleu)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .mot-geant { overflow: hidden; line-height: .95; padding-top: .06em; margin: 0 0 28px; border-bottom: 1px solid var(--color-ligne); }
+  .mot-geant span { display: block; font-family: var(--font-display); font-weight: 800; font-size: 8.6vw; letter-spacing: -.05em; white-space: nowrap; text-align: center; color: var(--color-encre); font-variation-settings: "wdth" 80; background: linear-gradient(180deg, var(--color-encre) 30%, var(--color-bleu)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 }
 
 /* Moins de mouvement : tout devient immédiat et statique. */
