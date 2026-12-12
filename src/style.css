@@ -328,10 +328,10 @@
   .pied-liens { display: flex; flex-wrap: wrap; gap: 10px 26px; font-weight: 500; }
   .copy { font-size: .85rem; color: var(--color-gris); margin: 0; }
   .mot-geant { overflow: hidden; line-height: .95; padding-top: .06em; margin: 0 0 28px; border-bottom: 1px solid var(--color-ligne); }
-  .mot-geant span { display: flex; flex-direction: column; align-items: center; font-family: var(--font-display); font-weight: 800; line-height: .9; white-space: nowrap; }
-  .mot-geant b, .mot-geant i { display: block; font-style: normal; background: linear-gradient(180deg, var(--color-encre) 20%, var(--color-nuit)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .mot-geant b { font-size: clamp(3.4rem, 12vw, 11rem); letter-spacing: -.05em; font-variation-settings: "wdth" 80; }
-  .mot-geant i { font-size: clamp(1.2rem, 4.55vw, 4.2rem); font-weight: 700; letter-spacing: .62em; margin: .2em 0 .25em .62em; background: linear-gradient(90deg, var(--color-bleu), #4f8ff7); -webkit-background-clip: text; background-clip: text; }
+  .mot-geant span { display: flex; flex-direction: column; align-items: center; font-family: var(--font-display); font-weight: 800; font-size: clamp(3rem, 10vw, 9rem); line-height: .9; letter-spacing: -.06em; white-space: nowrap; font-variation-settings: "wdth" 80; }
+  .mot-geant b, .mot-geant i { display: block; font-style: normal; font-weight: 800; -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .mot-geant b { background-image: linear-gradient(180deg, var(--color-encre) 35%, var(--color-nuit)); }
+  .mot-geant i { padding-bottom: .06em; background-image: linear-gradient(180deg, var(--color-nuit), var(--color-bleu) 75%); }
 }
 
 /* Moins de mouvement : tout devient immédiat et statique. */
