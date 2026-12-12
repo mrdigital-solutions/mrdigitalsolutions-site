@@ -327,8 +327,9 @@
   .pied-barre img { display: block; height: 30px; width: auto; }
   .pied-liens { display: flex; flex-wrap: wrap; gap: 10px 26px; font-weight: 500; }
   .copy { font-size: .85rem; color: var(--color-gris); margin: 0; }
+  @media (min-width: 1024px) { .pied-barre { padding-right: 76px; } }
   .mot-geant { overflow: hidden; line-height: .95; padding-top: .06em; margin: 0 0 28px; border-bottom: 1px solid var(--color-ligne); }
-  .mot-geant span { display: flex; flex-direction: column; align-items: center; font-family: var(--font-display); font-weight: 800; font-size: clamp(3rem, 10vw, 9rem); line-height: .9; letter-spacing: -.06em; white-space: nowrap; font-variation-settings: "wdth" 80; }
+  .mot-geant span { display: flex; flex-direction: column; align-items: center; font-family: var(--font-display); font-weight: 800; font-size: clamp(3.6rem, 13.5vw, 12.5rem); line-height: .9; letter-spacing: -.06em; white-space: nowrap; font-variation-settings: "wdth" 80; }
   .mot-geant b, .mot-geant i { display: block; font-style: normal; font-weight: 800; -webkit-background-clip: text; background-clip: text; color: transparent; }
   .mot-geant b { background-image: linear-gradient(180deg, var(--color-encre) 35%, var(--color-nuit)); }
   .mot-geant i { padding-bottom: .06em; background-image: linear-gradient(180deg, var(--color-nuit), var(--color-bleu) 75%); }

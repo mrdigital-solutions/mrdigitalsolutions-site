@@ -21,7 +21,7 @@ export function demarrer() {
 
   gsap.fromTo('.mot-geant span', { yPercent: 100 }, {
     yPercent: 0, ease: 'none',
-    scrollTrigger: { trigger: '.mot-geant', start: 'top bottom', end: 'bottom 80%', scrub: true },
+    scrollTrigger: { trigger: '.mot-geant', start: 'top bottom', end: () => Math.min(ScrollTrigger.maxScroll(window), document.querySelector('.mot-geant').getBoundingClientRect().bottom + scrollY - innerHeight * 0.85), scrub: true },
   });
 
   $$('.compteur').forEach((el) => {
