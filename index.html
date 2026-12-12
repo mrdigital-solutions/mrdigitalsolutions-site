@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
-<link rel="icon" type="image/png" href="favicon.png">
+<meta name="theme-color" content="#f7f9fc">
+<link rel="icon" type="image/png" href="/favicon.png">
 <title>MR Digital Solutions — Applications, logiciels et sites internet</title>
 <meta name="description" content="MR Digital Solutions conçoit et développe des applications mobiles, des logiciels et des sites internet sur mesure, de l'idée à la publication. Devis gratuit, partout en France.">
 <link rel="canonical" href="https://mrdigitalsolutions.fr/">
@@ -17,336 +17,305 @@
 <meta property="og:image" content="https://mrdigitalsolutions.fr/img/partage.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"MR Digital Solutions","url":"https://mrdigitalsolutions.fr/","logo":"https://mrdigitalsolutions.fr/img/logo-mrds.png","email":"mrdigitalsolutions.pro@gmail.com","telephone":"+33668139751","areaServed":"FR","description":"Conception et développement d'applications mobiles, de logiciels et de sites internet sur mesure.","identifier":{"@type":"PropertyValue","propertyID":"SIREN","value":"834059453"}}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"MR Digital Solutions","url":"https://mrdigitalsolutions.fr/","logo":"https://mrdigitalsolutions.fr/img/logo-mrds.png","image":"https://mrdigitalsolutions.fr/img/partage.jpg","email":"mrdigitalsolutions.pro@gmail.com","telephone":"+33668139751","areaServed":{"@type":"Country","name":"France"},"description":"Conception et développement d'applications mobiles, de logiciels et de sites internet sur mesure.","knowsAbout":["Applications Android","Logiciels de gestion","Sites internet","Applications web"],"identifier":{"@type":"PropertyValue","propertyID":"SIREN","value":"834059453"}}
 </script>
-<style>
-  :root { --text:#16142a; --muted:#5f5b78; --line:#e7e5f3; --c1:#3b4cca; --c2:#7b5cff; --c3:#ff5f8f; --c4:#19b6a6; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--text); background:#f6f6fc; line-height:1.6; }
-  .wrap { max-width:1000px; margin:0 auto; padding:0 22px; }
-  header { position:sticky; top:0; z-index:5; background:rgba(255,255,255,.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
-  header .wrap { display:flex; align-items:center; justify-content:space-between; height:68px; }
-  .brand { display:flex; align-items:center; gap:12px; font-weight:800; font-size:19px; color:var(--text); text-decoration:none; }
-  nav a { color:var(--muted); text-decoration:none; margin-left:22px; font-size:15px; font-weight:500; }
-  nav a:hover { color:var(--c1); }
-  .hero { margin:28px 0 10px; padding:76px 48px; border-radius:28px; color:#fff; position:relative; overflow:hidden;
-          background:radial-gradient(500px 300px at 85% 10%, rgba(255,95,143,.55), transparent 70%),
-                     radial-gradient(500px 300px at 10% 100%, rgba(25,182,166,.45), transparent 70%),
-                     linear-gradient(135deg,#1c2370,#3b4cca 50%,#7b5cff); }
-  .hero h1 { font-size:clamp(32px,5vw,52px); line-height:1.08; margin:0 0 18px; letter-spacing:-.03em; }
-  .hero p { font-size:19px; opacity:.92; max-width:620px; margin:0 0 28px; }
-  .btn { display:inline-block; background:#fff; color:var(--c1); font-weight:700; padding:12px 22px; border-radius:12px; text-decoration:none;
-         box-shadow:0 8px 22px rgba(0,0,0,.18); }
-  section { padding:44px 0; }
-  h2 { font-size:28px; letter-spacing:-.02em; margin:0 0 22px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:18px; padding:24px; box-shadow:0 2px 10px rgba(30,30,80,.04); }
-  .card h3 { margin:12px 0 6px; font-size:18px; }
-  .card p { margin:0; color:var(--muted); font-size:15px; }
-  .contact { background:linear-gradient(135deg,#eef0ff,#fdeff5); border:0; }
-  a { color:var(--c1); }
-  footer { margin-top:30px; border-top:1px solid var(--line); background:#fff; padding:22px 0 30px; color:var(--muted); font-size:13px; }
-  .foot-top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px; }
-  .legal { font-size:11.5px; line-height:1.55; color:#8a87a0; }
-  .btn2 { background:rgba(255,255,255,.14); color:#fff; box-shadow:none; border:1px solid rgba(255,255,255,.35); margin-left:8px; }
-  .intro-sec { color:var(--muted); margin:-10px 0 22px; }
-  .projets { display:grid; grid-template-columns:repeat(auto-fit,minmax(420px,1fr)); gap:18px; }
-  .projet { display:flex; gap:18px; align-items:flex-start; background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px; box-shadow:0 2px 10px rgba(30,30,80,.04); transition:transform .2s, box-shadow .2s; }
-  .projet:hover { transform:translateY(-3px); box-shadow:0 12px 30px rgba(30,30,80,.1); }
-  .projet img { width:64px; height:64px; border-radius:16px; flex:0 0 64px; box-shadow:0 6px 16px rgba(30,30,80,.15); }
-  .projet h3 { margin:2px 0 6px; font-size:19px; }
-  .projet p { margin:0 0 10px; color:var(--muted); font-size:15px; }
-  .mgp-nom { display:flex; flex-direction:column; line-height:1; margin:4px 0 10px !important; }
-  .mgp-l1 { font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif; font-weight:800; font-size:22px; letter-spacing:.04em; color:#0f1b2d; }
-  .mgp-l1 span { color:#14b8a6; }
-  .mgp-l2 { margin-top:5px; font-size:10px; font-weight:600; letter-spacing:.18em; color:#0d9488; }
-  .tags { display:flex; flex-wrap:wrap; gap:6px; }
-  .tags span { font-size:12px; font-weight:600; color:var(--c1); background:#eef0ff; padding:3px 10px; border-radius:999px; }
-  @media (max-width:560px) { .projets { grid-template-columns:1fr; } .projet { flex-direction:column; } .btn2 { margin:10px 0 0; } }
-  .brand .logo { display:block; height:40px; width:auto; }
-  .brand.small .logo { height:30px; }
-  .card .contact-intro { margin:0 0 18px; color:var(--text); }
-  #formContact label { display:block; font-size:14px; font-weight:600; color:var(--text); margin-bottom:14px; }
-  #formContact input, #formContact select, #formContact textarea { display:block; width:100%; margin-top:6px; padding:11px 13px; font:inherit; font-weight:400; color:var(--text);
-    background:#fff; border:1px solid #d9d6ec; border-radius:11px; outline:none; transition:border-color .15s, box-shadow .15s; }
-  #formContact textarea { resize:vertical; min-height:120px; }
-  #formContact input:focus, #formContact select:focus, #formContact textarea:focus { border-color:var(--c2); box-shadow:0 0 0 3px rgba(123,92,255,.18); }
-  #formContact .invalide { border-color:#e5484d; }
-  .champs { display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
-  .facult { font-weight:400; color:var(--muted); }
-  .piege { position:absolute !important; left:-9999px; width:1px; height:1px; overflow:hidden; }
-  .btn-envoyer { border:0; cursor:pointer; font:inherit; font-weight:700; color:#fff; background:linear-gradient(135deg,var(--c1),var(--c2)); }
-  .btn-envoyer:disabled { opacity:.6; cursor:wait; }
-  .card .form-etat { margin:14px 0 0; font-weight:600; min-height:1px; }
-  .form-etat.ok { color:#0f8a5f; } .form-etat.err { color:#c62f35; }
-  .card .form-note { margin:8px 0 0; font-size:12.5px; color:var(--muted); }
-  .card .contact-mail { margin:18px 0 0; padding-top:14px; border-top:1px solid rgba(59,76,202,.15); font-size:14px; }
-  @media (max-width:560px) { .champs { grid-template-columns:1fr; } .brand .logo { height:34px; } }
-  .svc { padding:0; overflow:hidden; display:flex; flex-direction:column; transition:transform .2s, box-shadow .2s; }
-  .svc:hover { transform:translateY(-3px); box-shadow:0 14px 34px rgba(30,30,80,.12); }
-  .svc-texte { padding:20px 24px 24px; }
-  .svc-texte h3 { margin:0 0 6px; }
-  .svc-visuel { height:210px; position:relative; overflow:hidden; display:flex; justify-content:center; align-items:flex-end; border-bottom:1px solid var(--line); }
-  .v-mobile { background:linear-gradient(160deg,#eaf2ff,#f3eeff); }
-  .v-logiciel { background:linear-gradient(160deg,#e9f7f5,#eaf2ff); align-items:center; }
-  .v-site { background:linear-gradient(160deg,#fdf0f3,#f6eefc); align-items:center; }
-  .tel { width:128px; height:250px; margin-bottom:-60px; border:6px solid #16142a; border-radius:24px; overflow:hidden; background:#fff; box-shadow:0 14px 30px rgba(22,20,42,.25); }
-  .tel img { width:100%; display:block; }
-  .ordi { width:78%; }
-  .ecran { border:6px solid #16142a; border-bottom-width:10px; border-radius:10px 10px 4px 4px; overflow:hidden; aspect-ratio:16/10; background:#fff; box-shadow:0 12px 26px rgba(22,20,42,.22); }
-  .ecran img { width:100%; height:100%; object-fit:cover; object-position:top left; display:block; }
-  .socle { height:8px; width:118%; margin-left:-9%; background:linear-gradient(#d7d6e2,#b9b7c9); border-radius:0 0 10px 10px; }
-  .nav { width:84%; border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 12px 30px rgba(22,20,42,.2); border:1px solid #e4e2ef; }
-  .barre { height:22px; background:#f1f0f7; display:flex; align-items:center; gap:5px; padding:0 9px; border-bottom:1px solid #e4e2ef; }
-  .barre i { width:8px; height:8px; border-radius:50%; background:#d4d2e2; } .barre i:first-child { background:#ff6b6b; } .barre i:nth-child(2) { background:#ffc145; } .barre i:nth-child(3) { background:#3fcf6e; }
-  .barre span { flex:1; height:10px; margin-left:8px; border-radius:6px; background:#fff; }
-  .nav img { width:100%; display:block; }
-  /* Fond blanc avec un fondu des couleurs du logo (bleu et noir) */
-  :root { --c1:#1d6ff2; --c2:#0b4fd0; --line:#e3e8f2; --text:#11151c; --muted:#5b6475; }
-  body { background:#ffffff; background-image:
-      radial-gradient(900px 520px at 0% 0%, rgba(29,111,242,.16), transparent 65%),
-      radial-gradient(700px 520px at 100% 30%, rgba(29,111,242,.10), transparent 65%),
-      radial-gradient(800px 600px at 15% 85%, rgba(17,21,28,.06), transparent 65%),
-      linear-gradient(180deg,#f4f7fd 0%,#ffffff 45%,#f3f6fc 100%);
-    background-attachment:fixed; }
-  header { background:rgba(255,255,255,.8); }
-  nav a:hover { color:#1d6ff2; }
-  .btn { color:#3b4cca; } .btn.btn2, .btn.btn-envoyer { color:#fff; }
-  .card, .projet { background:#fff; border:1px solid var(--line); box-shadow:0 10px 30px rgba(17,21,28,.07); }
-  .svc:hover, .projet:hover { box-shadow:0 18px 40px rgba(17,21,28,.12), 0 0 0 1px rgba(29,111,242,.25); }
-  .v-mobile, .v-logiciel, .v-site { background:radial-gradient(280px 180px at 50% 75%, rgba(29,111,242,.16), transparent 70%), linear-gradient(160deg,#f2f6fd,#e9eef8); }
-  .tags span { color:#1d4fb8; background:#edf3fe; border:1px solid #dce7fb; }
-  .contact { background:#fff; border:1px solid var(--line); }
-  #formContact input, #formContact select, #formContact textarea { background:#f8fafd; border:1px solid #d9e0ec; }
-  #formContact input:focus, #formContact select:focus, #formContact textarea:focus { border-color:#1d6ff2; box-shadow:0 0 0 3px rgba(29,111,242,.15); background:#fff; }
-  .btn-envoyer { background:linear-gradient(135deg,#11151c,#1d6ff2); box-shadow:0 8px 22px rgba(29,111,242,.28); }
-  .card .contact-mail { border-top-color:#e6ebf3; }
-  footer { background:rgba(255,255,255,.75); }
-  /* Finitions */
-  html { scroll-behavior:smooth; } section[id] { scroll-margin-top:84px; }
-  :focus-visible { outline:3px solid rgba(29,111,242,.45); outline-offset:2px; border-radius:6px; }
-  .surtitre { margin:0 0 6px; font-size:12.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#1d6ff2; }
-  nav a.nav-cta { color:#fff; background:#11151c; padding:8px 16px; border-radius:10px; }
-  nav a.nav-cta:hover { color:#fff; background:#1d6ff2; }
-  .menu-btn { display:none; width:42px; height:42px; border:1px solid var(--line); border-radius:11px; background:#fff; cursor:pointer; padding:0; flex-direction:column; align-items:center; justify-content:center; gap:4px; }
-  .menu-btn span { display:block; width:18px; height:2px; border-radius:2px; background:#11151c; transition:transform .2s, opacity .2s; }
-  .menu-ouvert .menu-btn span:nth-child(1) { transform:translateY(6px) rotate(45deg); }
-  .menu-ouvert .menu-btn span:nth-child(2) { opacity:0; }
-  .menu-ouvert .menu-btn span:nth-child(3) { transform:translateY(-6px) rotate(-45deg); }
-  .hero-actions { display:flex; flex-wrap:wrap; gap:10px; }
-  .hero-actions .btn2 { margin-left:0; }
-  .hero-points { list-style:none; display:flex; flex-wrap:wrap; gap:8px 22px; margin:26px 0 0; padding:0; font-size:14.5px; opacity:.95; }
-  .hero-points li::before { content:"✓"; display:inline-grid; place-items:center; width:18px; height:18px; margin-right:7px; border-radius:50%; background:rgba(255,255,255,.2); font-size:11px; font-weight:800; }
-  .etapes { list-style:none; counter-reset:e; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
-  .etapes li { counter-increment:e; background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px 20px; box-shadow:0 10px 30px rgba(17,21,28,.06); position:relative; }
-  .etapes li::before { content:counter(e); display:grid; place-items:center; width:34px; height:34px; margin-bottom:14px; border-radius:10px; font-weight:800; color:#fff; background:linear-gradient(135deg,#11151c,#1d6ff2); }
-  .etapes b { display:block; font-size:17px; margin-bottom:6px; }
-  .etapes span { display:block; color:var(--muted); font-size:14.5px; }
-  .contact-autres { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; padding-top:16px; border-top:1px solid #e6ebf3; }
-  .ca-lien { display:inline-flex; align-items:center; gap:8px; padding:9px 14px; border-radius:11px; background:#f4f7fc; border:1px solid #e3e8f2; color:var(--text); text-decoration:none; font-size:14px; font-weight:600; }
-  .ca-lien:hover { border-color:#1d6ff2; color:#1d6ff2; }
-  .ca-wa { background:#25d366; border-color:#25d366; color:#fff; box-shadow:0 6px 16px rgba(37,211,102,.3); }
-  .ca-wa:hover { background:#1ebe5b; border-color:#1ebe5b; color:#fff; }
-  .ca-lien svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
-  .form-note a { color:inherit; }
-  .foot-liens a { margin-left:18px; font-size:14px; color:var(--muted); text-decoration:none; } .foot-liens a:hover { color:#1d6ff2; }
-  .copy { margin-top:12px; font-size:12px; color:#8a90a0; }
-  .legal a { color:inherit; }
-  @media (max-width:900px) { .etapes { grid-template-columns:1fr 1fr; } }
-  @media (max-width:560px) {
-    .menu-btn { display:flex; }
-    header nav#menu { display:none; position:absolute; top:68px; left:12px; right:12px; flex-direction:column; padding:8px; background:#fff; border:1px solid var(--line); border-radius:16px; box-shadow:0 18px 40px rgba(17,21,28,.14); }
-    .menu-ouvert header nav#menu { display:flex; }
-    header nav#menu a { margin:0; padding:12px 14px; border-radius:10px; font-size:16px; }
-    header nav#menu a.nav-cta { margin-top:4px; text-align:center; }
-    .etapes { grid-template-columns:1fr; }
-    .hero-points { flex-direction:column; }
-    .foot-liens a { margin:0 14px 0 0; }
-  }
-  @media (max-width:560px) { .hero { padding:48px 24px; } }
-</style>
+<script>
+  /* Animations riches seulement sur grand écran avec souris, et jamais si l'utilisateur demande moins de mouvement. */
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    var calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var bureau = matchMedia('(min-width: 1024px) and (pointer: fine)').matches;
+    if (!calme && bureau) {
+      d.classList.add('anim', 'anim-attente');
+      try { if (!sessionStorage.getItem('mrds-vu')) { d.classList.add('pre'); sessionStorage.setItem('mrds-vu', '1'); } } catch (e) {}
+      setTimeout(function () { d.classList.remove('pre', 'anim-attente'); }, 3000);
+    }
+  })();
+</script>
+<script type="module" src="/src/main.js"></script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="./"><img class="logo" src="img/logo-mrds.png" alt="MR Digital Solutions" width="203" height="40"></a>
-    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
-    <nav id="menu"><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#realisations">Réalisations</a><a href="#contact" class="nav-cta">Contact</a></nav>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<div class="prechargement" aria-hidden="true">
+  <img src="/img/opt/logo-mrds-304.webp" alt="" width="304" height="60">
+  <span class="pre-barre"><i></i></span>
+</div>
+<div class="progression" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="curseur" aria-hidden="true"><i class="curseur-point"></i><i class="curseur-anneau"></i></div>
+
+<header class="entete">
+  <div class="entete-pilule">
+    <a class="marque" href="./" aria-label="MR Digital Solutions, accueil">
+      <picture><source type="image/avif" srcset="/img/opt/logo-mrds-304.avif 1x, /img/opt/logo-mrds-607.avif 2x"><img src="/img/opt/logo-mrds-304.webp" srcset="/img/opt/logo-mrds-304.webp 1x, /img/opt/logo-mrds-607.webp 2x" alt="MR Digital Solutions" width="172" height="34"></picture>
+    </a>
+    <nav class="nav-bureau" aria-label="Navigation principale">
+      <a class="lien-souligne" href="#services">Services</a>
+      <a class="lien-souligne" href="#methode">Méthode</a>
+      <a class="lien-souligne" href="#realisations">Réalisations</a>
+      <a class="nav-cta aimant" href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span></button>
   </div>
 </header>
 
-<main class="wrap">
-  <div class="hero">
-    <h1>Des applications simples,<br>utiles et bien conçues.</h1>
-    <p>MR Digital Solutions conçoit et développe des applications mobiles, des logiciels et des sites internet sur mesure, de l'idée à la publication.</p>
-    <div class="hero-actions"><a class="btn" href="#contact">Demander un devis gratuit</a> <a class="btn btn2" href="#realisations">Voir nos réalisations</a></div>
-    <ul class="hero-points"><li>Devis gratuit et sans engagement</li><li>Réponse sous 24 à 48 h</li><li>Interlocuteur unique, du début à la fin</li></ul>
+<div class="menu-mobile" id="menu-mobile" hidden>
+  <nav aria-label="Navigation mobile">
+    <a href="#services">Services</a>
+    <a href="#methode">Méthode</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <p class="menu-mobile-pied"><a href="https://wa.me/33668139751" target="_blank" rel="noopener">WhatsApp : 06 68 13 97 51</a></p>
+</div>
+
+<main id="contenu">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-titre">
+    <div class="hero-fond" aria-hidden="true"><i class="tache tache-1"></i><i class="tache tache-2"></i><i class="tache tache-3"></i></div>
+    <div class="cadre hero-grille">
+      <h1 id="hero-titre" class="hero-titre">Des applications simples,<br> utiles et bien conçues.</h1>
+      <div class="hero-texte">
+        <p class="hero-intro">MR Digital Solutions conçoit et développe des applications mobiles, des logiciels et des sites internet sur mesure, de l'idée à la publication.</p>
+        <div class="hero-actions">
+          <a class="btn btn-corail aimant" href="#contact"><span>Demander un devis gratuit</span></a>
+          <a class="btn btn-contour" href="#realisations"><span>Voir nos réalisations</span></a>
+        </div>
+        <ul class="hero-points">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Devis gratuit et sans engagement</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Réponse sous 24&nbsp;à&nbsp;48&nbsp;h</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Interlocuteur unique, du début à la fin</li>
+        </ul>
+      </div>
+      <div class="hero-scene" aria-hidden="true">
+        <div class="scene-ordi profondeur" data-p="0.5">
+          <div class="ordi-ecran"><picture><source type="image/avif" srcset="/img/opt/svc-logiciel-480.avif 480w, /img/opt/svc-logiciel-720.avif 720w" sizes="(min-width:1024px) 34vw, 80vw"><img src="/img/opt/svc-logiciel-720.webp" srcset="/img/opt/svc-logiciel-480.webp 480w, /img/opt/svc-logiciel-720.webp 720w" sizes="(min-width:1024px) 34vw, 80vw" alt="" width="720" height="450" loading="lazy" decoding="async"></picture></div>
+          <div class="ordi-socle"></div>
+        </div>
+        <div class="scene-tel profondeur" data-p="1.1">
+          <picture><source type="image/avif" srcset="/img/opt/svc-mobile-300.avif"><img src="/img/opt/svc-mobile-300.webp" alt="" width="300" height="649" loading="lazy" decoding="async"></picture>
+        </div>
+        <div class="scene-icone icone-a profondeur" data-p="1.6"><img src="/img/opt/mici-compagnon-96.webp" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
+        <div class="scene-icone icone-b profondeur" data-p="2"><img src="/img/opt/kapto-96.webp" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
+        <div class="scene-icone icone-c profondeur" data-p="1.3"><img src="/img/opt/mon-college-96.webp" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+    <a class="defiler" href="#services"><span class="sr">Faire défiler vers les services</span><i aria-hidden="true"></i></a>
+  </section>
+
+  <!-- BANDEAU DES PLATEFORMES -->
+  <div class="bandeau" aria-label="Plateformes et technologies">
+    <div class="bandeau-piste">
+      <ul class="bandeau-liste">
+        <li>Android</li><li>Android TV</li><li>Applications web</li><li>Ordinateur</li><li>Tablette</li><li>Google Play</li><li>Intelligence artificielle</li><li>Paiement en ligne</li><li>Synchronisation</li>
+      </ul>
+      <ul class="bandeau-liste" aria-hidden="true">
+        <li>Android</li><li>Android TV</li><li>Applications web</li><li>Ordinateur</li><li>Tablette</li><li>Google Play</li><li>Intelligence artificielle</li><li>Paiement en ligne</li><li>Synchronisation</li>
+      </ul>
+    </div>
   </div>
 
-  <section id="services">
-    <p class="surtitre">Ce que nous faisons</p>
-    <h2>Services</h2>
-    <div class="grid svc-grid">
-      <div class="card svc"><div class="svc-visuel v-mobile"><div class="tel"><img src="img/svc-mobile.jpg" loading="lazy" decoding="async" alt="Les Petits Explorateurs sur téléphone"></div></div>
-        <div class="svc-texte"><h3>Applications mobiles</h3><p>Applications Android pensées pour être rapides, claires et agréables à utiliser, jusqu'à la publication sur Google Play.</p></div></div>
-      <div class="card svc"><div class="svc-visuel v-logiciel"><div class="ordi"><div class="ecran"><img src="img/svc-logiciel.jpg" loading="lazy" decoding="async" alt="MyGarage Pro sur ordinateur"></div><div class="socle"></div></div></div>
-        <div class="svc-texte"><h3>Logiciels</h3><p>Logiciels de gestion et outils sur mesure qui simplifient le quotidien des professionnels.</p></div></div>
-      <div class="card svc"><div class="svc-visuel v-site"><div class="nav"><div class="barre"><i></i><i></i><i></i><span></span></div><img src="img/svc-site.jpg" loading="lazy" decoding="async" alt="Site de Kapto"></div></div>
-        <div class="svc-texte"><h3>Sites internet</h3><p>Sites vitrines, catalogues et applications web modernes, adaptés au mobile comme à l'ordinateur.</p></div></div>
-    </div>
-  </section>
-
-  <section id="methode">
-    <p class="surtitre">Comment ça se passe</p>
-    <h2>Une méthode simple, en 4 étapes</h2>
-    <ol class="etapes">
-      <li><b>On en parle</b><span>Vous décrivez votre idée et vos besoins. Nous vous conseillons et vous envoyons un devis gratuit.</span></li>
-      <li><b>Maquette</b><span>Vous voyez les écrans avant le développement et vous validez chaque choix.</span></li>
-      <li><b>Développement</b><span>Nous construisons l'application ou le site, avec des points réguliers pour que vous suiviez l'avancement.</span></li>
-      <li><b>Publication et suivi</b><span>Mise en ligne, publication sur Google Play si besoin, puis corrections et évolutions.</span></li>
-    </ol>
-  </section>
-
-  <section id="realisations">
-    <p class="surtitre">Portfolio</p>
-    <h2>Nos réalisations</h2>
-    <p class="intro-sec">Quelques applications et sites conçus, développés et publiés par MR Digital Solutions.</p>
-    <div class="projets">
-      <article class="projet">
-        <img src="img/mygaragepro.png" loading="lazy" decoding="async" alt="" width="64" height="64">
-        <div><h3 class="mgp-nom" aria-label="MyGarage Pro"><span class="mgp-l1">MYGARAGE <span>PRO</span></span><span class="mgp-l2">GESTION DU GARAGE</span></h3>
-        <p>Logiciel de gestion pour les garages de véhicules d'occasion : fichier clients et rappels, stock et marges, Cerfa préremplis, livre de police et dossier pour le comptable. Synchronisé entre ordinateur, téléphone et tablette, avec abonnement en ligne.</p>
-        <div class="tags"><span>Logiciel</span><span>Ordinateur et mobile</span><span>Abonnement</span></div></div>
-      </article>
-      <article class="projet">
-        <img src="img/mici-compagnon.png" loading="lazy" decoding="async" alt="" width="64" height="64">
-        <div><h3>MICI Compagnon</h3>
-        <p>Application de suivi au quotidien pour les personnes atteintes de la maladie de Crohn ou de rectocolite : symptômes, traitements, analyses, rendez-vous et rapport à montrer au médecin. Disponible en français et en anglais (IBD Companion).</p>
-        <div class="tags"><span>Android</span><span>Santé</span></div></div>
-      </article>
-      <article class="projet">
-        <img src="img/kapto.png" loading="lazy" decoding="async" alt="" width="64" height="64">
-        <div><h3>Kapto</h3>
-        <p>Application pour enregistrer sur son téléphone les vidéos de TikTok, Instagram, Facebook, Snapchat et X, en vidéo (MP4) ou en audio (MP3), simplement en collant le lien.</p>
-        <div class="tags"><span>Android</span><span>Multimédia</span></div></div>
-      </article>
-      <article class="projet">
-        <img src="img/aura-tv.png" loading="lazy" decoding="async" alt="" width="64" height="64">
-        <div><h3>AURA TV</h3>
-        <p>Lecteur multimédia pour regarder les chaînes, films et séries de ses propres listes de lecture, sur téléviseur, téléphone et ordinateur : profils, favoris, historique et reprise de la lecture.</p>
-        <div class="tags"><span>Android TV</span><span>Mobile</span><span>Ordinateur</span></div></div>
-      </article>
-      <article class="projet">
-        <img src="img/petits-explorateurs.png" loading="lazy" decoding="async" alt="" width="64" height="64">
-        <div><h3>Les Petits Explorateurs</h3>
-        <p>Activités ludiques de français, de mathématiques, de sciences et de lecture pour les enfants du CP au CM2, avec une voix qui lit les consignes.</p>
-        <div class="tags"><span>Android</span><span>Éducation</span></div></div>
-      </article>
-      <article class="projet">
-        <img src="img/mon-college.png" loading="lazy" decoding="async" alt="" width="64" height="64">
-        <div><h3>Mon collège</h3>
-        <p>Application de révision de la 6e à la 3e : cours conformes aux programmes officiels, explications simples et exercices corrigés, renouvelés à chaque essai.</p>
-        <div class="tags"><span>Application web</span><span>Éducation</span></div></div>
-      </article>
-      <article class="projet">
-        <img src="img/mes-cours-1re.png" loading="lazy" decoding="async" alt="" width="64" height="64">
-        <div><h3>Mes cours de 1re</h3>
-        <p>Application de révision pour la première générale, en spécialités Maths et Physique-Chimie : cours, explications simples, exercices corrigés et aide par intelligence artificielle.</p>
-        <div class="tags"><span>Application web</span><span>Éducation</span><span>IA</span></div></div>
-      </article>
-      <article class="projet">
-        <img src="img/selection-parfumee.png" loading="lazy" decoding="async" alt="" width="64" height="64">
-        <div><h3>Sélection Parfumée</h3>
-        <p>Catalogue en ligne pour un revendeur de parfums : recherche, filtres et commande envoyée en un clic sur WhatsApp.</p>
-        <div class="tags"><span>Site internet</span><span>Catalogue</span></div></div>
-      </article>
-    </div>
-  </section>
-
-  <section id="contact">
-    <p class="surtitre">Parlons de votre projet</p>
-    <h2>Contact</h2>
-    <div class="card contact">
-      <p class="contact-intro">Une question, un projet d'application, de logiciel ou de site internet ? Décrivez-le en quelques mots : <b>devis gratuit</b>, réponse sous 24 à 48 h.</p>
-      <form id="formContact" novalidate>
-        <div class="champs">
-          <label>Nom *<input name="nom" autocomplete="name" required maxlength="100"></label>
-          <label>E-mail *<input name="email" type="email" autocomplete="email" required maxlength="160"></label>
-          <label>Téléphone <span class="facult">(facultatif)</span><input name="tel" type="tel" autocomplete="tel" maxlength="30"></label>
-          <label>Votre projet<select name="projet"><option>Application mobile</option><option>Logiciel</option><option>Site internet</option><option>Autre</option></select></label>
+  <!-- SERVICES -->
+  <section id="services" class="section cadre" aria-labelledby="services-titre">
+    <h2 id="services-titre" class="titre-section">Services</h2>
+    <div class="bento">
+      <article class="tuile tuile-mobile projecteur">
+        <div class="tuile-texte">
+          <h3>Applications mobiles</h3>
+          <p>Applications Android pensées pour être rapides, claires et agréables à utiliser, jusqu'à la publication sur Google Play.</p>
         </div>
-        <label>Message *<textarea name="message" rows="5" required maxlength="4000" placeholder="Votre idée, vos besoins, vos délais…"></textarea></label>
-        <label class="piege" aria-hidden="true">Site<input name="site" tabindex="-1" autocomplete="off"></label>
-        <button class="btn btn-envoyer" type="submit">Envoyer le message</button>
-        <p class="form-etat" id="formEtat" role="status"></p>
-        <p class="form-note">Vos informations servent uniquement à répondre à votre demande. Détails dans notre <a href="confidentialite/">politique de confidentialité</a>.</p>
-      </form>
+        <div class="tuile-visuel"><div class="tel-cadre"><picture><source type="image/avif" srcset="/img/opt/svc-mobile-300.avif"><img src="/img/opt/svc-mobile-300.webp" loading="lazy" decoding="async" alt="Les Petits Explorateurs sur téléphone" width="300" height="649"></picture></div></div>
+      </article>
+      <article class="tuile tuile-logiciel projecteur">
+        <div class="tuile-texte">
+          <h3>Logiciels</h3>
+          <p>Logiciels de gestion et outils sur mesure qui simplifient le quotidien des professionnels.</p>
+        </div>
+        <div class="tuile-visuel"><div class="ecran-cadre"><picture><source type="image/avif" srcset="/img/opt/svc-logiciel-480.avif 480w, /img/opt/svc-logiciel-720.avif 720w" sizes="(min-width:1024px) 30vw, 90vw"><img src="/img/opt/svc-logiciel-720.webp" srcset="/img/opt/svc-logiciel-480.webp 480w, /img/opt/svc-logiciel-720.webp 720w" sizes="(min-width:1024px) 30vw, 90vw" loading="lazy" decoding="async" alt="MyGarage Pro sur ordinateur" width="720" height="450"></picture></div></div>
+      </article>
+      <article class="tuile tuile-site projecteur">
+        <div class="tuile-texte">
+          <h3>Sites internet</h3>
+          <p>Sites vitrines, catalogues et applications web modernes, adaptés au mobile comme à l'ordinateur.</p>
+        </div>
+        <div class="tuile-visuel"><div class="navigateur"><div class="nav-barre" aria-hidden="true"><i></i><i></i><i></i><span></span></div><picture><source type="image/avif" srcset="/img/opt/svc-site-480.avif 480w, /img/opt/svc-site-730.avif 730w" sizes="(min-width:1024px) 30vw, 90vw"><img src="/img/opt/svc-site-730.webp" srcset="/img/opt/svc-site-480.webp 480w, /img/opt/svc-site-730.webp 730w" sizes="(min-width:1024px) 30vw, 90vw" loading="lazy" decoding="async" alt="Site de Kapto" width="730" height="460"></picture></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- METHODE -->
+  <section id="methode" class="section methode" aria-labelledby="methode-titre">
+    <div class="cadre methode-grille">
+      <div class="methode-tete">
+        <h2 id="methode-titre" class="titre-section">Une méthode simple, en 4 étapes</h2>
+        <div class="methode-ligne" aria-hidden="true"><i></i></div>
+      </div>
+      <ol class="etapes">
+        <li class="etape"><span class="etape-num" aria-hidden="true"><b>1</b><b class="plein">1</b></span><div><h3>On en parle</h3><p>Vous décrivez votre idée et vos besoins. Nous vous conseillons et vous envoyons un devis gratuit.</p></div></li>
+        <li class="etape"><span class="etape-num" aria-hidden="true"><b>2</b><b class="plein">2</b></span><div><h3>Maquette</h3><p>Vous voyez les écrans avant le développement et vous validez chaque choix.</p></div></li>
+        <li class="etape"><span class="etape-num" aria-hidden="true"><b>3</b><b class="plein">3</b></span><div><h3>Développement</h3><p>Nous construisons l'application ou le site, avec des points réguliers pour que vous suiviez l'avancement.</p></div></li>
+        <li class="etape"><span class="etape-num" aria-hidden="true"><b>4</b><b class="plein">4</b></span><div><h3>Publication et suivi</h3><p>Mise en ligne, publication sur Google Play si besoin, puis corrections et évolutions.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- REALISATIONS -->
+  <section id="realisations" class="section realisations" aria-labelledby="realisations-titre">
+    <div class="realisations-epingle">
+      <div class="cadre realisations-tete">
+        <div>
+          <h2 id="realisations-titre" class="titre-section">Nos réalisations</h2>
+          <p class="intro-section">Quelques applications et sites conçus, développés et publiés par MR Digital Solutions.</p>
+        </div>
+        <dl class="chiffres">
+          <div><dt>projets réalisés</dt><dd><span class="compteur" data-cible="8">8</span></dd></div>
+          <div><dt>plateformes : Android, Android TV, web, ordinateur</dt><dd><span class="compteur" data-cible="4">4</span></dd></div>
+          <div><dt>pour vous répondre, au plus tard</dt><dd><span class="compteur" data-cible="48">48</span>&nbsp;h</dd></div>
+        </dl>
+        <div class="filtres" role="group" aria-label="Filtrer les réalisations">
+          <button type="button" class="filtre" data-filtre="tous" aria-pressed="true">Tous</button>
+          <button type="button" class="filtre" data-filtre="android" aria-pressed="false">Android</button>
+          <button type="button" class="filtre" data-filtre="web" aria-pressed="false">Web</button>
+          <button type="button" class="filtre" data-filtre="logiciel" aria-pressed="false">Logiciels</button>
+        </div>
+      </div>
+      <div class="piste-fenetre" tabindex="0" aria-label="Liste des réalisations, défilable">
+        <div class="piste">
+          <article class="projet projet-mgp" data-cat="logiciel" style="--teinte:#14b8a6">
+            <div class="projet-visuel"><picture><source type="image/avif" srcset="/img/opt/mygaragepro-96.avif 96w, /img/opt/mygaragepro-192.avif 192w" sizes="112px"><img src="/img/opt/mygaragepro-192.webp" srcset="/img/opt/mygaragepro-96.webp 96w, /img/opt/mygaragepro-192.webp 192w" sizes="112px" loading="lazy" decoding="async" alt="" width="112" height="112"></picture></div>
+            <div class="projet-corps">
+              <h3 class="mgp-nom" aria-label="MyGarage Pro"><span class="mgp-l1" aria-hidden="true">MYGARAGE <span>PRO</span></span><span class="mgp-l2" aria-hidden="true">GESTION DU GARAGE</span></h3>
+              <p>Logiciel de gestion pour les garages de véhicules d'occasion : fichier clients et rappels, stock et marges, Cerfa préremplis, livre de police et dossier pour le comptable. Synchronisé entre ordinateur, téléphone et tablette, avec abonnement en ligne.</p>
+              <ul class="tags"><li>Logiciel</li><li>Ordinateur et mobile</li><li>Abonnement</li></ul>
+            </div>
+          </article>
+          <article class="projet" data-cat="android" style="--teinte:#1a8aa8">
+            <div class="projet-visuel"><picture><source type="image/avif" srcset="/img/opt/mici-compagnon-96.avif 96w, /img/opt/mici-compagnon-192.avif 192w" sizes="112px"><img src="/img/opt/mici-compagnon-192.webp" srcset="/img/opt/mici-compagnon-96.webp 96w, /img/opt/mici-compagnon-192.webp 192w" sizes="112px" loading="lazy" decoding="async" alt="" width="112" height="112"></picture></div>
+            <div class="projet-corps">
+              <h3>MICI Compagnon</h3>
+              <p>Application de suivi au quotidien pour les personnes atteintes de la maladie de Crohn ou de rectocolite : symptômes, traitements, analyses, rendez-vous et rapport à montrer au médecin. Disponible en français et en anglais (IBD Companion).</p>
+              <ul class="tags"><li>Android</li><li>Santé</li></ul>
+            </div>
+          </article>
+          <article class="projet" data-cat="android" style="--teinte:#b44cc0">
+            <div class="projet-visuel"><picture><source type="image/avif" srcset="/img/opt/kapto-96.avif 96w, /img/opt/kapto-192.avif 192w" sizes="112px"><img src="/img/opt/kapto-192.webp" srcset="/img/opt/kapto-96.webp 96w, /img/opt/kapto-192.webp 192w" sizes="112px" loading="lazy" decoding="async" alt="" width="112" height="112"></picture></div>
+            <div class="projet-corps">
+              <h3>Kapto</h3>
+              <p>Application pour enregistrer sur son téléphone les vidéos de TikTok, Instagram, Facebook, Snapchat et X, en vidéo (MP4) ou en audio (MP3), simplement en collant le lien.</p>
+              <ul class="tags"><li>Android</li><li>Multimédia</li></ul>
+            </div>
+          </article>
+          <article class="projet" data-cat="android logiciel" style="--teinte:#2563a8">
+            <div class="projet-visuel"><picture><source type="image/avif" srcset="/img/opt/aura-tv-96.avif 96w, /img/opt/aura-tv-192.avif 192w" sizes="112px"><img src="/img/opt/aura-tv-192.webp" srcset="/img/opt/aura-tv-96.webp 96w, /img/opt/aura-tv-192.webp 192w" sizes="112px" loading="lazy" decoding="async" alt="" width="112" height="112"></picture></div>
+            <div class="projet-corps">
+              <h3>AURA TV</h3>
+              <p>Lecteur multimédia pour regarder les chaînes, films et séries de ses propres listes de lecture, sur téléviseur, téléphone et ordinateur : profils, favoris, historique et reprise de la lecture.</p>
+              <ul class="tags"><li>Android TV</li><li>Mobile</li><li>Ordinateur</li></ul>
+            </div>
+          </article>
+          <article class="projet" data-cat="android" style="--teinte:#ef9a4a">
+            <div class="projet-visuel"><picture><source type="image/avif" srcset="/img/opt/petits-explorateurs-96.avif 96w, /img/opt/petits-explorateurs-192.avif 192w" sizes="112px"><img src="/img/opt/petits-explorateurs-192.webp" srcset="/img/opt/petits-explorateurs-96.webp 96w, /img/opt/petits-explorateurs-192.webp 192w" sizes="112px" loading="lazy" decoding="async" alt="" width="112" height="112"></picture></div>
+            <div class="projet-corps">
+              <h3>Les Petits Explorateurs</h3>
+              <p>Activités ludiques de français, de mathématiques, de sciences et de lecture pour les enfants du CP au CM2, avec une voix qui lit les consignes.</p>
+              <ul class="tags"><li>Android</li><li>Éducation</li></ul>
+            </div>
+          </article>
+          <article class="projet" data-cat="web" style="--teinte:#f0733a">
+            <div class="projet-visuel"><picture><source type="image/avif" srcset="/img/opt/mon-college-96.avif 96w, /img/opt/mon-college-192.avif 192w" sizes="112px"><img src="/img/opt/mon-college-192.webp" srcset="/img/opt/mon-college-96.webp 96w, /img/opt/mon-college-192.webp 192w" sizes="112px" loading="lazy" decoding="async" alt="" width="112" height="112"></picture></div>
+            <div class="projet-corps">
+              <h3>Mon collège</h3>
+              <p>Application de révision de la 6e à la 3e : cours conformes aux programmes officiels, explications simples et exercices corrigés, renouvelés à chaque essai.</p>
+              <ul class="tags"><li>Application web</li><li>Éducation</li></ul>
+            </div>
+          </article>
+          <article class="projet" data-cat="web" style="--teinte:#5050d0">
+            <div class="projet-visuel"><picture><source type="image/avif" srcset="/img/opt/mes-cours-1re-96.avif 96w, /img/opt/mes-cours-1re-192.avif 192w" sizes="112px"><img src="/img/opt/mes-cours-1re-192.webp" srcset="/img/opt/mes-cours-1re-96.webp 96w, /img/opt/mes-cours-1re-192.webp 192w" sizes="112px" loading="lazy" decoding="async" alt="" width="112" height="112"></picture></div>
+            <div class="projet-corps">
+              <h3>Mes cours de 1re</h3>
+              <p>Application de révision pour la première générale, en spécialités Maths et Physique-Chimie : cours, explications simples, exercices corrigés et aide par intelligence artificielle.</p>
+              <ul class="tags"><li>Application web</li><li>Éducation</li><li>IA</li></ul>
+            </div>
+          </article>
+          <article class="projet" data-cat="web" style="--teinte:#c24fa8">
+            <div class="projet-visuel"><picture><source type="image/avif" srcset="/img/opt/selection-parfumee-96.avif 96w, /img/opt/selection-parfumee-192.avif 192w" sizes="112px"><img src="/img/opt/selection-parfumee-192.webp" srcset="/img/opt/selection-parfumee-96.webp 96w, /img/opt/selection-parfumee-192.webp 192w" sizes="112px" loading="lazy" decoding="async" alt="" width="112" height="112"></picture></div>
+            <div class="projet-corps">
+              <h3>Sélection Parfumée</h3>
+              <p>Catalogue en ligne pour un revendeur de parfums : recherche, filtres et commande envoyée en un clic sur WhatsApp.</p>
+              <ul class="tags"><li>Site internet</li><li>Catalogue</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section cadre contact" aria-labelledby="contact-titre">
+    <div class="contact-cote">
+      <h2 id="contact-titre" class="titre-section">Contact</h2>
+      <p class="contact-intro">Une question, un projet d'application, de logiciel ou de site internet ? Décrivez-le en quelques mots : <b>devis gratuit</b>, réponse sous 24&nbsp;à&nbsp;48&nbsp;h.</p>
       <div class="contact-autres">
         <a class="ca-lien ca-wa" href="https://wa.me/33668139751" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.99 16.34a2 2 0 0 1 .1 1.17l-1.07 3.29a1 1 0 0 0 1.24 1.17l3.41-1a2 2 0 0 1 1.1.1 10 10 0 1 0-4.78-4.73"/></svg>WhatsApp : 06 68 13 97 51</a>
         <a class="ca-lien" href="mailto:mrdigitalsolutions.pro@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-9 5.7a2 2 0 0 1-2 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>mrdigitalsolutions.pro@gmail.com</a>
       </div>
     </div>
+    <div class="formulaire-carte">
+      <form id="formContact" novalidate>
+        <div class="champs">
+          <div class="champ"><input id="f-nom" name="nom" autocomplete="name" required maxlength="100" placeholder=" " aria-describedby="e-nom"><label for="f-nom">Nom *</label><span class="champ-ok" aria-hidden="true"></span><small class="champ-err" id="e-nom">Indiquez votre nom.</small></div>
+          <div class="champ"><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="160" placeholder=" " aria-describedby="e-email"><label for="f-email">E-mail *</label><span class="champ-ok" aria-hidden="true"></span><small class="champ-err" id="e-email">Vérifiez votre adresse e-mail.</small></div>
+          <div class="champ"><input id="f-tel" name="tel" type="tel" autocomplete="tel" maxlength="30" placeholder=" "><label for="f-tel">Téléphone <span class="facult">(facultatif)</span></label></div>
+          <div class="champ champ-select"><select id="f-projet" name="projet"><option>Application mobile</option><option>Logiciel</option><option>Site internet</option><option>Autre</option></select><label for="f-projet">Votre projet</label></div>
+        </div>
+        <div class="champ champ-message"><textarea id="f-message" name="message" rows="5" required maxlength="4000" placeholder=" " aria-describedby="e-message a-message"></textarea><label for="f-message">Message *</label><span class="champ-ok" aria-hidden="true"></span><small class="champ-aide" id="a-message">Votre idée, vos besoins, vos délais…</small><small class="champ-err" id="e-message">Votre message est un peu court.</small></div>
+        <label class="piege" aria-hidden="true">Site<input name="site" tabindex="-1" autocomplete="off"></label>
+        <button class="btn btn-encre btn-envoyer aimant" type="submit"><span>Envoyer le message</span></button>
+        <p class="form-etat" id="formEtat" role="status"></p>
+        <p class="form-note">Vos informations servent uniquement à répondre à votre demande. Détails dans notre <a href="/confidentialite/">politique de confidentialité</a>.</p>
+      </form>
+      <div class="form-succes" hidden tabindex="-1">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29"/><path d="M19 33.5l8.5 8.5L45 24"/></svg>
+        <p class="succes-titre">Message envoyé</p>
+        <p>Merci, votre message a bien été envoyé. Nous vous répondons rapidement.</p>
+        <button type="button" class="btn btn-contour-encre form-nouveau"><span>Écrire un autre message</span></button>
+      </div>
+    </div>
   </section>
-
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-top">
-      <span class="brand small"><img class="logo" src="img/logo-mrds.png" alt="MR Digital Solutions" width="152" height="30" loading="lazy"></span>
-      <nav class="foot-liens"><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#contact">Contact</a><a href="confidentialite/">Confidentialité</a></nav>
+<a class="wa-flottant" href="https://wa.me/33668139751" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.99 16.34a2 2 0 0 1 .1 1.17l-1.07 3.29a1 1 0 0 0 1.24 1.17l3.41-1a2 2 0 0 1 1.1.1 10 10 0 1 0-4.78-4.73"/><path d="M9 9.5c.3 2.4 2.1 4.3 4.6 4.9l1.3-1.1 1.6.8-.4 1.7c-3.9.2-7.5-3.3-7.4-7.2l1.7-.4.8 1.6z"/></svg>
+</a>
+
+<footer class="pied">
+  <div class="cadre">
+    <div class="pied-haut">
+      <picture><source type="image/avif" srcset="/img/opt/logo-mrds-304.avif"><img src="/img/opt/logo-mrds-304.webp" alt="MR Digital Solutions" width="152" height="30" loading="lazy"></picture>
+      <nav class="pied-liens" aria-label="Liens du pied de page">
+        <a class="lien-souligne" href="#services">Services</a>
+        <a class="lien-souligne" href="#realisations">Réalisations</a>
+        <a class="lien-souligne" href="#contact">Contact</a>
+        <a class="lien-souligne" href="/confidentialite/">Confidentialité</a>
+      </nav>
     </div>
     <div class="legal" id="mentions">
-      <b>Mentions légales</b> · Éditeur et directeur de la publication : MR Digital Solutions, entrepreneur individuel · SIREN 834 059 453 ·
-      Contact : mrdigitalsolutions.pro@gmail.com · WhatsApp : 06 68 13 97 51 ·
-      Hébergement : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis ·
-      Formulaire de contact : Cloudflare, Inc. et Google LLC (sous-traitants) ·
-      Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience. <a href="confidentialite/">Politique de confidentialité</a>.
+      <p><b>Mentions légales</b></p>
+      <p>Éditeur et directeur de la publication : MR Digital Solutions, entrepreneur individuel. SIREN 834 059 453.</p>
+      <p>Contact : mrdigitalsolutions.pro@gmail.com. WhatsApp : 06 68 13 97 51.</p>
+      <p>Hébergement : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+      <p>Formulaire de contact : Cloudflare, Inc. et Google LLC (sous-traitants).</p>
+      <p>Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience. <a href="/confidentialite/">Politique de confidentialité</a>.</p>
     </div>
-    <div class="copy">© 2026 MR Digital Solutions. Tous droits réservés.</div>
+    <p class="copy">© 2026 MR Digital Solutions. Tous droits réservés.</p>
   </div>
+  <div class="mot-geant" aria-hidden="true"><span>MR DIGITAL</span></div>
 </footer>
-<script>
-(() => {
-  const b = document.querySelector('.menu-btn');
-  const fermer = () => { document.body.classList.remove('menu-ouvert'); b.setAttribute('aria-expanded', 'false'); };
-  b.addEventListener('click', () => { const o = document.body.classList.toggle('menu-ouvert'); b.setAttribute('aria-expanded', o); });
-  document.querySelectorAll('#menu a').forEach((a) => a.addEventListener('click', fermer));
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fermer(); });
-})();
-</script>
-<script>
-(() => {
-  const f = document.getElementById('formContact'), etat = document.getElementById('formEtat');
-  const debut = Date.now();
-  const msg = (t, c) => { etat.textContent = t; etat.className = 'form-etat ' + (c || ''); };
-  f.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const d = Object.fromEntries(new FormData(f));
-    const erreurs = [];
-    f.querySelectorAll('.invalide').forEach((x) => x.classList.remove('invalide'));
-    if ((d.nom || '').trim().length < 2) erreurs.push('nom');
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test((d.email || '').trim())) erreurs.push('email');
-    if ((d.message || '').trim().length < 10) erreurs.push('message');
-    if (erreurs.length) {
-      erreurs.forEach((n) => f.elements[n].classList.add('invalide'));
-      f.elements[erreurs[0]].focus();
-      return msg(erreurs[0] === 'email' ? 'Vérifiez votre adresse e-mail.' : erreurs[0] === 'message' ? 'Votre message est un peu court.' : 'Indiquez votre nom.', 'err');
-    }
-    const b = f.querySelector('button'); b.disabled = true; msg('Envoi en cours…');
-    try {
-      const r = await fetch('https://mygaragepro-verif.mrdigitalsolutions.workers.dev/contact', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...d, duree: Date.now() - debut }),
-      });
-      const j = await r.json().catch(() => ({}));
-      if (j.ok) { f.reset(); msg('Merci, votre message a bien été envoyé. Nous vous répondons rapidement.', 'ok'); }
-      else if (j.erreur === 'limite') msg('Trop de messages envoyés pour le moment. Réessayez plus tard ou écrivez-nous par e-mail.', 'err');
-      else msg("Le message n'a pas pu partir. Réessayez, ou écrivez-nous par e-mail.", 'err');
-    } catch { msg("Pas de connexion. Réessayez, ou écrivez-nous par e-mail.", 'err'); }
-    b.disabled = false;
-  });
-})();
-</script>
 </body>
 </html>
