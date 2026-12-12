@@ -20,8 +20,8 @@ export function demarrer() {
   gsap.to('.progression', { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 0.3 } });
 
   gsap.fromTo('.mot-geant span', { yPercent: 100 }, {
-    yPercent: 12, ease: 'none',
-    scrollTrigger: { trigger: '.pied', start: 'top bottom', end: 'bottom bottom', scrub: true },
+    yPercent: 0, ease: 'none',
+    scrollTrigger: { trigger: '.mot-geant', start: 'top bottom', end: 'bottom 80%', scrub: true },
   });
 
   $$('.compteur').forEach((el) => {
