@@ -221,7 +221,10 @@
   }
 
   /* ───── Réalisations ───── */
-  .realisations { padding-bottom: clamp(60px, 8vw, 110px); overflow: clip; }
+  .realisations { padding-top: clamp(64px, 8vw, 110px); padding-bottom: clamp(24px, 3vw, 40px); overflow: clip; }
+  .realisations + .contact { padding-top: clamp(56px, 7vw, 100px); }
+  .bientot-play { position: absolute; top: 12px; left: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px 5px 8px; border-radius: 999px; font-size: .74rem; font-weight: 700; color: var(--color-encre); background: rgba(255,255,255,.88); box-shadow: 0 6px 16px -8px rgba(17,21,28,.35); backdrop-filter: blur(6px); }
+  .bientot-play svg { width: 13px; height: 13px; fill: #0f766e; }
   .realisations-tete { display: grid; gap: 28px; margin-bottom: 40px; }
   .chiffres { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px 40px; margin: 0; }
   .chiffres > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 6px; }
@@ -256,12 +259,28 @@
   @media (min-width: 1024px) {
     .realisations-tete { grid-template-columns: 1fr auto; align-items: end; }
     .filtres { grid-column: 1 / -1; }
-    .anim .piste-fenetre { overflow: visible; scroll-snap-type: none; }
-    .anim .realisations-epingle { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 90px; }
+    .piste-epinglee .piste-fenetre { overflow: visible; scroll-snap-type: none; }
+    
     .projet { width: 380px; }
     .anim .projet-visuel { height: 170px; }
     .anim .realisations-tete { margin-bottom: 24px; }
     .anim .realisations .titre-section { font-size: clamp(2.6rem, 5vw, 4.6rem); }
+    /* Écran trop bas pour épingler : grille qui défile normalement */
+    .anim:not(.piste-epinglee) .piste-fenetre { overflow: visible; scroll-snap-type: none; }
+    .anim:not(.piste-epinglee) .piste { flex-wrap: wrap; justify-content: center; width: auto; max-width: 1320px; margin-inline: auto; }
+    .anim:not(.piste-epinglee) .projet { width: 350px; }
+  }
+  /* Écrans d'ordinateur peu hauts : cartes et en-tête plus compacts */
+  @media (min-width: 1024px) and (max-height: 920px) {
+    .anim .realisations-tete { gap: 14px 28px; margin-bottom: 14px; }
+    .anim .realisations .titre-section { font-size: clamp(2.2rem, 4vw, 3.4rem); }
+    .anim .realisations .intro-section { margin-top: 6px; }
+    .anim .projet-visuel { height: 118px; }
+    .anim .projet-visuel img { width: 84px; height: 84px; border-radius: 20px; }
+    .anim .projet-corps { padding: 18px 24px 20px; }
+    .anim .projet h3 { font-size: 1.45rem; margin-bottom: 8px; }
+    .anim .projet p { font-size: .9rem; margin-bottom: 12px; }
+    .piste-epinglee .piste-fenetre { padding: 6px 0 14px; }
   }
 
   /* ───── Contact ───── */

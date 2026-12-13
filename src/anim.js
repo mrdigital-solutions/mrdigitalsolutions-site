@@ -172,20 +172,6 @@ export function demarrer() {
       });
     });
 
-    /* Réalisations : défilement horizontal épinglé */
-    const piste = $('.piste');
-    const distance = () => Math.max(1, piste.scrollWidth - innerWidth);
-    const horiz = gsap.to(piste, {
-      x: () => -distance(), ease: 'none',
-      scrollTrigger: { id: 'piste', trigger: '.realisations-epingle', start: 'top top', end: () => `+=${distance()}`, pin: true, scrub: 1, invalidateOnRefresh: true, anticipatePin: 1 },
-    });
-    $$('.projet').forEach((p) => {
-      gsap.from($('.projet-visuel img', p), {
-        rotation: -12, scale: 0.7, ease: 'none',
-        scrollTrigger: { trigger: p, containerAnimation: horiz, start: 'left right', end: 'left 45%', scrub: true },
-      });
-    });
-
     return () => {
       removeEventListener('pointermove', surBouge); removeEventListener('pointermove', bouge);
       document.removeEventListener('pointerover', survol);
@@ -194,6 +180,28 @@ export function demarrer() {
       gsap.ticker.remove(tic); lenis.destroy(); lenis = null; window.__lenis = null; html.classList.remove('lenis');
       titre.revert();
     };
+  });
+
+  /* ═════ Réalisations : défilement horizontal épinglé ═════
+     Seulement si l'écran est assez haut pour montrer les cartes en entier ;
+     sinon les cartes passent en grille et défilent normalement. */
+  mm.add('(min-width: 1024px) and (pointer: fine) and (min-height: 720px)', () => {
+    html.classList.add('piste-epinglee');
+    const piste = $('.piste');
+    /* Épinglée centrée sous le menu (80 px) : pas de vide au-dessus ni en dessous */
+    const epingle = $('.realisations-epingle');
+    const distance = () => Math.max(1, piste.scrollWidth - innerWidth);
+    const horiz = gsap.to(piste, {
+      x: () => -distance(), ease: 'none',
+      scrollTrigger: { id: 'piste', trigger: epingle, start: () => `top ${Math.max(80, (innerHeight + 80 - epingle.offsetHeight) / 2)}px`, end: () => `+=${distance()}`, pin: true, scrub: 1, invalidateOnRefresh: true, anticipatePin: 1 },
+    });
+    $$('.projet').forEach((p) => {
+      gsap.from($('.projet-visuel img', p), {
+        rotation: -12, scale: 0.7, ease: 'none',
+        scrollTrigger: { trigger: p, containerAnimation: horiz, start: 'left right', end: 'left 45%', scrub: true },
+      });
+    });
+    return () => html.classList.remove('piste-epinglee');
   });
 
   html.classList.remove('anim-attente');
