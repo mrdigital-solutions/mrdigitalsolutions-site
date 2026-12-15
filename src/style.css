@@ -225,7 +225,7 @@
   .realisations + .contact { padding-top: clamp(56px, 7vw, 100px); }
   .bientot-play { position: absolute; top: 12px; left: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px 5px 8px; border-radius: 999px; font-size: .74rem; font-weight: 700; color: var(--color-encre); background: rgba(255,255,255,.88); box-shadow: 0 6px 16px -8px rgba(17,21,28,.35); backdrop-filter: blur(6px); }
   .bientot-play svg { width: 13px; height: 13px; fill: #0f766e; }
-  .sur-play { min-height: 34px; padding: 0 14px 0 11px; font-size: .8rem; text-decoration: none; color: #fff; background: #0f766e; transition: background .3s, transform .4s var(--ease-ressort); }
+  .sur-play { min-height: 30px; padding: 0 14px 0 11px; font-size: .8rem; text-decoration: none; color: #fff; background: #0f766e; transition: background .3s, transform .4s var(--ease-ressort); }
   .sur-play svg { fill: #fff; }
   .sur-play:hover { background: #12302f; transform: scale(1.05); }
   .sur-play:focus-visible { outline: 3px solid var(--color-encre); outline-offset: 2px; }
@@ -248,7 +248,7 @@
   .piste { display: flex; gap: 18px; width: max-content; padding-inline: max(20px, calc((100vw - 1240px) / 2)); }
   .projet { scroll-snap-align: center; width: min(82vw, 400px); flex: none; border-radius: 28px; background: #fff; border: 1px solid var(--color-ligne); overflow: hidden; display: flex; flex-direction: column; transition: transform .6s var(--ease-sortie), box-shadow .6s var(--ease-sortie); }
   .projet.masque { display: none; }
-  .projet-visuel { position: relative; height: 210px; display: grid; place-items: center; overflow: hidden; background: radial-gradient(120% 90% at 50% 110%, color-mix(in oklab, var(--teinte) 55%, white), color-mix(in oklab, var(--teinte) 14%, white) 70%); }
+  .projet-visuel { position: relative; height: 210px; padding-top: 40px; display: grid; place-items: center; overflow: hidden; background: radial-gradient(120% 90% at 50% 110%, color-mix(in oklab, var(--teinte) 55%, white), color-mix(in oklab, var(--teinte) 14%, white) 70%); }
   .projet-visuel::after { content: ""; position: absolute; width: 200px; height: 200px; border-radius: 50%; background: color-mix(in oklab, var(--teinte) 35%, transparent); filter: blur(40px); z-index: 0; transition: transform .7s var(--ease-sortie); }
   .projet-visuel picture { position: relative; z-index: 1; }
   .projet-visuel img { display: block; width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 24px 40px -16px color-mix(in oklab, var(--teinte) 60%, black); transition: transform .7s var(--ease-ressort); }
@@ -284,7 +284,7 @@
     .anim .realisations-tete { gap: 14px 28px; margin-bottom: 14px; }
     .anim .realisations .titre-section { font-size: clamp(2.2rem, 4vw, 3.4rem); }
     .anim .realisations .intro-section { margin-top: 6px; }
-    .anim .projet-visuel { height: 118px; }
+    .anim .projet-visuel { height: 138px; }
     .anim .projet-visuel img { width: 84px; height: 84px; border-radius: 20px; }
     .anim .projet-corps { padding: 18px 24px 20px; }
     .anim .projet h3 { font-size: 1.45rem; margin-bottom: 8px; }
