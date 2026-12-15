@@ -225,6 +225,10 @@
   .realisations + .contact { padding-top: clamp(56px, 7vw, 100px); }
   .bientot-play { position: absolute; top: 12px; left: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px 5px 8px; border-radius: 999px; font-size: .74rem; font-weight: 700; color: var(--color-encre); background: rgba(255,255,255,.88); box-shadow: 0 6px 16px -8px rgba(17,21,28,.35); backdrop-filter: blur(6px); }
   .bientot-play svg { width: 13px; height: 13px; fill: #0f766e; }
+  .sur-play { min-height: 34px; padding: 0 14px 0 11px; font-size: .8rem; text-decoration: none; color: #fff; background: #0f766e; transition: background .3s, transform .4s var(--ease-ressort); }
+  .sur-play svg { fill: #fff; }
+  .sur-play:hover { background: #12302f; transform: scale(1.05); }
+  .sur-play:focus-visible { outline: 3px solid var(--color-encre); outline-offset: 2px; }
   .projet-lien { position: absolute; top: 12px; right: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 12px 0 14px; border-radius: 999px; font-size: .8rem; font-weight: 700; text-decoration: none; color: #042f2e; background: #2dd4bf; box-shadow: 0 8px 20px -8px rgba(45,212,191,.8); transition: background .3s, color .3s, transform .4s var(--ease-ressort); }
   .projet-lien svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: transform .4s var(--ease-ressort); }
   .projet-lien:hover { background: #fff; color: #0f1b2d; transform: scale(1.05); }
