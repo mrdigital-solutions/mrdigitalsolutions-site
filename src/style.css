@@ -125,7 +125,7 @@
   .tache-2 { width: 46vmax; height: 46vmax; right: -16vmax; top: 8vmax; background: radial-gradient(circle, rgba(11,42,102,.22), transparent 66%); }
   .tache-3 { width: 30vmax; height: 30vmax; left: 38%; bottom: -16vmax; background: radial-gradient(circle, rgba(255,107,74,.18), transparent 66%); }
   .hero-grille { display: grid; gap: 34px; align-items: center; }
-  .hero-titre { font-size: clamp(2.7rem, 10.5vw, 7rem); font-weight: 750; letter-spacing: -.05em; line-height: .94; margin: 0; font-variation-settings: "wdth" 85; }
+  .hero-titre { font-size: clamp(2.7rem, 10.5vw, 7rem); font-weight: 750; letter-spacing: -.03em; line-height: 1; margin: 0; font-variation-settings: "wdth" 85; }
   @media (max-width: 1023px) { .hero-titre br { display: none; } }
   .hero-intro { font-size: clamp(1.08rem, 1.5vw, 1.3rem); color: #3a4456; max-width: 44ch; margin: 0 0 30px; }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
