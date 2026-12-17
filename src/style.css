@@ -227,6 +227,7 @@
   .bientot-play svg { width: 13px; height: 13px; fill: #0f766e; }
   .sur-play { min-height: 30px; padding: 0 14px 0 11px; font-size: .8rem; text-decoration: none; color: #fff; background: #0f766e; transition: background .3s, transform .4s var(--ease-ressort); }
   .sur-play svg { fill: #fff; }
+  @media (max-width: 639px) { .sur-play-long { display: none; } }
   .sur-play:hover { background: #12302f; transform: scale(1.05); }
   .sur-play:focus-visible { outline: 3px solid var(--color-encre); outline-offset: 2px; }
   .projet-lien { position: absolute; top: 12px; right: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 12px 0 14px; border-radius: 999px; font-size: .8rem; font-weight: 700; text-decoration: none; color: #042f2e; background: #2dd4bf; box-shadow: 0 8px 20px -8px rgba(45,212,191,.8); transition: background .3s, color .3s, transform .4s var(--ease-ressort); }
